@@ -2,6 +2,8 @@
 
 This project implements a Data Lake using Apache Spark and Hadoop, configured with Docker for easy development and deployment. All jobs run in **cluster mode** with YARN for distributed processing.
 
+[![Architecture diagram of matheuspassini/tech-company-big-data](https://gitdiagram.com/matheuspassini/tech-company-big-data/diagram.png)](https://gitdiagram.com/matheuspassini/tech-company-big-data?utm_source=readme&utm_medium=picture)
+
 ## Table of Contents
 
 - [Project Purpose](#project-purpose)
